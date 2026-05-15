@@ -1,0 +1,26 @@
+# Hermes Agent Configuration
+# Backend to use: ollama, huggingface, or openai_compat
+backend: openai_compat
+
+# Model name (as recognized by the backend/provider)
+model: NousResearch/Hermes-3-Llama-3.1-8B
+
+# Generation parameters
+temperature: 0.7
+max_tokens: 2048
+
+# Maximum tool-calling iterations before stopping
+max_depth: 5
+
+# OpenAI-compatible backend settings
+openai_compat:
+  base_url: https://api.together.xyz/v1
+
+# Ollama backend settings (if using backend: ollama)
+ollama:
+  host: http://localhost:11434
+
+# HuggingFace backend settings (if using backend: huggingface)
+huggingface:
+  quantize_4bit: false
+  device: auto
